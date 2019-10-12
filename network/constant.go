@@ -14,6 +14,5 @@ const (
 	cHashMap command = "hashMap"
 	cGetBlock command = "getBlock"
 	cBlock  command = "block"
-	cTransaction command = "transaction"
 )
 
